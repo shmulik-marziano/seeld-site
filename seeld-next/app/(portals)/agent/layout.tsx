@@ -33,7 +33,7 @@ const navigation = [
     name: "Commissions",
     href: "/agent/commissions",
     icon: DollarSign,
-    hebrewName: "עמלות",
+    hebrewName: "מחשבון עמלות",
   },
   {
     name: "Calendar",
